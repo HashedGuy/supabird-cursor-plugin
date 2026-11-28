@@ -1,8 +1,8 @@
 {
   "name": "supabird",
   "displayName": "SupaBird",
-  "version": "1.0.0",
-  "description": "Write drafts in your voice or like creators you follow, then schedule them on X. Check today's growth tasks, posting slots, and performance, and optionally cross-post to LinkedIn, Threads, or Bluesky.",
+  "version": "1.0.1",
+  "description": "Write posts in your voice or like creators you follow, then schedule them on X, LinkedIn, Threads, Bluesky, Instagram and TikTok. Check today's growth tasks, posting slots and performance, find viral post ideas, and turn YouTube videos into posts.",
   "author": {
     "name": "SupaBird OÜ",
     "url": "https://supabird.io"

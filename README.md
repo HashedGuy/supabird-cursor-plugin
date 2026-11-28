@@ -1,12 +1,12 @@
 # SupaBird
 
-Write, schedule, and research X posts from Claude or Cursor. This repository is the plugin. The SupaBird service stays on [supabird.io](https://supabird.io). The plugin only tells the app how to connect.
+Write, schedule, and research posts for X, LinkedIn, Threads, Bluesky, Instagram and TikTok from Claude or Cursor. This repository is the plugin. The SupaBird service stays on [supabird.io](https://supabird.io). The plugin only tells the app how to connect.
 
 ## Use it
 
 Install the plugin, then connect SupaBird when asked and sign in with the account you want to post from. SupaBird Pro, or an active trial, is required. Some actions use account credits.
 
-Ask for a draft in your voice, a search of public posts, today's growth tasks, or a post scheduled on X. Cross-posting to LinkedIn, Threads, or Bluesky works only for networks already connected in SupaBird.
+Ask for a draft in your voice, viral post ideas, posts from a YouTube video, today's growth tasks, or a post scheduled on any network you've connected in SupaBird.
 
 ## Data
 
