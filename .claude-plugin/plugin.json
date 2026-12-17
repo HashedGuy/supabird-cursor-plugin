@@ -1,13 +1,15 @@
 {
   "name": "supabird",
   "displayName": "SupaBird",
-  "version": "1.0.1",
-  "description": "Write posts in your voice or like creators you follow, then schedule them on X, LinkedIn, Threads, Bluesky, Instagram and TikTok. Check today's growth tasks, posting slots and performance, find viral post ideas, and turn YouTube videos into posts.",
+  "version": "1.0.2",
+  "description": "Write, schedule and research social posts for X, LinkedIn, Threads, Bluesky, Instagram and TikTok. Some answers are written by other AI models: Claude (Anthropic) and Gemini (Google).",
   "author": {
     "name": "SupaBird OÜ",
+    "email": "farid@supabird.io",
     "url": "https://supabird.io"
   },
-  "license": "MIT",
   "homepage": "https://supabird.io",
-  "privacyPolicyUrl": "https://supabird.io/privacy"
+  "repository": "https://github.com/HashedGuy/supabird-cursor-plugin",
+  "privacyPolicyUrl": "https://supabird.io/privacy",
+  "license": "MIT"
 }
