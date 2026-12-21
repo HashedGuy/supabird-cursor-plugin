@@ -1,8 +1,8 @@
 {
   "name": "supabird",
   "displayName": "SupaBird",
-  "version": "1.0.1",
-  "description": "Write posts in your voice or like creators you follow, then schedule them on X, LinkedIn, Threads, Bluesky, Instagram and TikTok. Check today's growth tasks, posting slots and performance, find viral post ideas, and turn YouTube videos into posts. Research public posts, profiles, trends, lists, and communities.",
+  "version": "1.0.2",
+  "description": "Write posts in your voice or like creators you follow, then schedule them on X, LinkedIn, Threads, Bluesky, Instagram and TikTok. Check today's growth tasks, posting slots and performance, find viral post ideas, and turn YouTube videos into posts. Research public posts, profiles, trends, lists, and communities. Get a daily feed of posts to learn from across networks with Content Machine, and find posts to reply to and answer comments on your posts with Engage.",
   "author": {
     "name": "SupaBird",
     "email": "farid@supabird.io"

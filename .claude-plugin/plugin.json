@@ -1,8 +1,8 @@
 {
   "name": "supabird",
   "displayName": "SupaBird",
-  "version": "1.0.2",
-  "description": "Write, schedule and research social posts for X, LinkedIn, Threads, Bluesky, Instagram and TikTok. Some answers are written by other AI models: Claude (Anthropic) and Gemini (Google).",
+  "version": "1.0.3",
+  "description": "Write, schedule and research social posts for X, LinkedIn, Threads, Bluesky, Instagram, TikTok and Facebook Pages, find posts to learn from and reply to, and answer comments on your posts. Some answers are written by other AI models: Claude (Anthropic) and Gemini (Google).",
   "author": {
     "name": "SupaBird OÜ",
     "email": "farid@supabird.io",
